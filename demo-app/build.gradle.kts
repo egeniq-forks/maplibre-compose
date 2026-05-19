@@ -70,6 +70,7 @@ kotlin {
     all { languageSettings { optIn("androidx.compose.material3.ExperimentalMaterial3Api") } }
 
     commonMain.dependencies {
+      implementation(libs.kotlinx.datetime)
       implementation(libs.jetbrains.compose.components.resources)
       implementation(libs.jetbrains.compose.foundation)
       implementation(libs.jetbrains.compose.material3)

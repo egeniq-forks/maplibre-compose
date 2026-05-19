@@ -45,6 +45,25 @@ private fun getMapAlignment(position: MapPosition): Alignment {
   }
 }
 
+/**
+ *
+ *     private func setupWMTSLayer() {
+ *         let xml = try! String(contentsOf: URL(string: "https://flysafe.radar.knmi.cloud/wmts/1.0.0/WMTSCapabilities.xml")!, encoding: String.Encoding.utf8)
+ *         guard let resource = MCWmtsCapabilitiesResource.create(xml),
+ *               let wmtsLayer = resource.getAllLayers().last else {
+ *             return
+ *         }
+ *
+ *         let foo = resource.createLayer(wmtsLayer.identifier, tileLoaders: [My0TextureLoader()])!.getConfig()!
+ *         //           layers = [wmtsLayer]
+ *         let til = TiledRasterLayer(config: foo, loaders: [My0TextureLoader()])
+ *         layers = [
+ *             VectorLayer("base-map", styleURL: "https://api.pdok.nl/kadaster/brt-achtergrondkaart/ogc/v1/styles/standaard_zonder_labels__netherlandsrdnewquad"),
+ *             til
+ *         ]
+ *     }
+ * */
+
 @Composable
 fun DemoMap(state: DemoState, padding: PaddingValues = PaddingValues()) {
   Box(Modifier.background(MaterialTheme.colorScheme.background).fillMaxSize()) {

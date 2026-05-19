@@ -22,10 +22,11 @@ enum class Protomaps(override val isDark: Boolean = false) : DemoStyle {
 
   override val base =
     BaseStyle.Uri(
-      "https://api.protomaps.com/styles/v5/${name.lowercase()}/en.json?key=73c45a97eddd43fb"
+      "https://api.pdok.nl/kadaster/brt-achtergrondkaart/ogc/v1/styles/standaard_zonder_labels__netherlandsrdnewquad"
     )
 
-  override val anchorBelowSymbols = Anchor.Below("address_label")
+  override val anchorBelowSymbols = Anchor.Top
+//  override val anchorBelowSymbols = Anchor.Below("address_label")
 }
 
 enum class OpenFreeMap(override val isDark: Boolean = false) : DemoStyle {

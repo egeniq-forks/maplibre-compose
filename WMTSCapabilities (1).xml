@@ -1,0 +1,189 @@
+<?xml version="1.0"?>
+<Capabilities xmlns="http://www.opengis.net/wmts/1.0" xmlns:ows="http://www.opengis.net/ows/1.1" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:gml="http://www.opengis.net/gml" xsi:schemaLocation="http://www.opengis.net/wmts/1.0 http://schemas.opengis.net/wmts/1.0/wmtsGetCapabilities_response.xsd" version="1.0.0">
+  <ows:ServiceIdentification>
+    <ows:Title></ows:Title>
+    <ows:Abstract></ows:Abstract>
+    <ows:ServiceType>OGC WMTS</ows:ServiceType>
+    <ows:ServiceTypeVersion>1.0.0</ows:ServiceTypeVersion>
+    <ows:Fees>none</ows:Fees>
+    <ows:AccessConstraints>none</ows:AccessConstraints>
+  </ows:ServiceIdentification>
+  <ows:OperationsMetadata>
+    <ows:Operation name="GetCapabilities">
+      <ows:DCP>
+        <ows:HTTP>
+          <ows:Get xlink:href="https://flysafe.radar.knmi.cloud/wmts?">
+            <ows:Constraint name="GetEncoding">
+              <ows:AllowedValues>
+                <ows:Value>RESTful</ows:Value>
+              </ows:AllowedValues>
+            </ows:Constraint>
+          </ows:Get>
+        </ows:HTTP>
+      </ows:DCP>
+    </ows:Operation>
+    <ows:Operation name="GetTile">
+      <ows:DCP>
+        <ows:HTTP>
+          <ows:Get xlink:href="https://flysafe.radar.knmi.cloud/wmts?">
+            <ows:Constraint name="GetEncoding">
+              <ows:AllowedValues>
+                <ows:Value>RESTful</ows:Value>
+              </ows:AllowedValues>
+            </ows:Constraint>
+          </ows:Get>
+        </ows:HTTP>
+      </ows:DCP>
+    </ows:Operation>
+    <ows:Operation name="GetFeatureInfo">
+      <ows:DCP>
+        <ows:HTTP>
+          <ows:Get xlink:href="https://flysafe.radar.knmi.cloud/wmts?">
+            <ows:Constraint name="GetEncoding">
+              <ows:AllowedValues>
+                <ows:Value>RESTful</ows:Value>
+              </ows:AllowedValues>
+            </ows:Constraint>
+          </ows:Get>
+        </ows:HTTP>
+      </ows:DCP>
+    </ows:Operation>
+  </ows:OperationsMetadata>
+  <Contents>
+    <Layer>
+      <ows:Title>Bird Density NL - BIRD notice To AirMen (BIRDTAM)</ows:Title>
+      <ows:Abstract></ows:Abstract>
+      <ows:WGS84BoundingBox>
+        <ows:LowerCorner>0.4487154502059423 46.46788163323876</ows:LowerCorner>
+        <ows:UpperCorner>16.119280140925916 55.30397265223177</ows:UpperCorner>
+      </ows:WGS84BoundingBox>
+      <ows:Identifier>birdtam</ows:Identifier>
+      <Style isDefault="true">
+        <ows:Identifier>default</ows:Identifier>
+      </Style>
+      <Format>image/png</Format>
+      <Dimension>
+        <ows:Identifier>Time</ows:Identifier>
+        <Default>2026-05-19T10:15:00Z</Default>
+        <Value>2026-04-19T10:15:00Z</Value>
+        <Value>2026-05-19T10:15:00Z</Value>
+      </Dimension>
+      <TileMatrixSetLink>
+        <TileMatrixSet>EPSG:3857</TileMatrixSet>
+      </TileMatrixSetLink>
+      <ResourceURL format="image/png" resourceType="tile"
+        template="https://flysafe.radar.knmi.cloud/wmts/birdtam/{Time}/{TileMatrixSet}/{TileMatrix}/{TileRow}/{TileCol}.png"/>
+    </Layer>
+    <Layer>
+      <ows:Title>Bird Density NL - Vertically Integrated bird Density (VID)</ows:Title>
+      <ows:Abstract></ows:Abstract>
+      <ows:WGS84BoundingBox>
+        <ows:LowerCorner>0.4487154502059423 46.46788163323876</ows:LowerCorner>
+        <ows:UpperCorner>16.119280140925916 55.30397265223177</ows:UpperCorner>
+      </ows:WGS84BoundingBox>
+      <ows:Identifier>vid</ows:Identifier>
+      <Style isDefault="true">
+        <ows:Identifier>default</ows:Identifier>
+      </Style>
+      <Format>image/png</Format>
+      <Dimension>
+        <ows:Identifier>Time</ows:Identifier>
+        <Default>2026-05-19T10:15:00Z</Default>
+        <Value>2026-04-19T10:15:00Z</Value>
+        <Value>2026-05-19T10:15:00Z</Value>
+      </Dimension>
+      <TileMatrixSetLink>
+        <TileMatrixSet>EPSG:3857</TileMatrixSet>
+      </TileMatrixSetLink>
+      <ResourceURL format="image/png" resourceType="tile"
+        template="https://flysafe.radar.knmi.cloud/wmts/vid/{Time}/{TileMatrixSet}/{TileMatrix}/{TileRow}/{TileCol}.png"/>
+    </Layer>
+    <Layer>
+      <ows:Title>Solarterminator</ows:Title>
+      <ows:Abstract></ows:Abstract>
+      <ows:WGS84BoundingBox>
+        <ows:LowerCorner>-4.042860970391665 43.286271118918236</ows:LowerCorner>
+        <ows:UpperCorner>20.610856561523523 57.779244257696995</ows:UpperCorner>
+      </ows:WGS84BoundingBox>
+      <ows:Identifier>solarterminator</ows:Identifier>
+      <Style isDefault="true">
+        <ows:Identifier>default</ows:Identifier>
+      </Style>
+      <Format>image/png</Format>
+      <Dimension>
+        <ows:Identifier>Time</ows:Identifier>
+        <Default>2026-05-19T10:15:00Z</Default>
+        <Value>2026-04-19T10:15:00Z</Value>
+        <Value>2026-05-19T10:15:00Z</Value>
+      </Dimension>
+      <TileMatrixSetLink>
+        <TileMatrixSet>EPSG:3857_solt</TileMatrixSet>
+      </TileMatrixSetLink>
+      <ResourceURL format="image/png" resourceType="tile"
+        template="https://flysafe.radar.knmi.cloud/wmts/solarterminator/{Time}/{TileMatrixSet}/{TileMatrix}/{TileRow}/{TileCol}.png"/>
+    </Layer>
+    <TileMatrixSet>
+      <ows:Identifier>EPSG:3857</ows:Identifier>
+      <ows:SupportedCRS>urn:ogc:def:crs:EPSG:3857</ows:SupportedCRS>
+      <TileMatrix>
+        <ows:Identifier>00</ows:Identifier>
+        <ScaleDenominator>2076713.4307309522</ScaleDenominator>
+        <TopLeftCorner>49950.775428 7421085.917351</TopLeftCorner>
+        <TileWidth>3000</TileWidth>
+        <TileHeight>3000</TileHeight>
+        <MatrixWidth>1</MatrixWidth>
+        <MatrixHeight>1</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>01</ows:Identifier>
+        <ScaleDenominator>1038356.7153654761</ScaleDenominator>
+        <TopLeftCorner>49950.775428 7421085.917351</TopLeftCorner>
+        <TileWidth>3000</TileWidth>
+        <TileHeight>3000</TileHeight>
+        <MatrixWidth>2</MatrixWidth>
+        <MatrixHeight>2</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>02</ows:Identifier>
+        <ScaleDenominator>519178.357682738</ScaleDenominator>
+        <TopLeftCorner>49950.775428 7421085.917351</TopLeftCorner>
+        <TileWidth>3000</TileWidth>
+        <TileHeight>3000</TileHeight>
+        <MatrixWidth>4</MatrixWidth>
+        <MatrixHeight>4</MatrixHeight>
+      </TileMatrix>
+    </TileMatrixSet>
+    <TileMatrixSet>
+      <ows:Identifier>EPSG:3857_solt</ows:Identifier>
+      <ows:SupportedCRS>urn:ogc:def:crs:EPSG:3857</ows:SupportedCRS>
+      <TileMatrix>
+        <ows:Identifier>00</ows:Identifier>
+        <ScaleDenominator>3267189.6212071427</ScaleDenominator>
+        <TopLeftCorner>-450049.224572 7921085.917351</TopLeftCorner>
+        <TileWidth>3000</TileWidth>
+        <TileHeight>3000</TileHeight>
+        <MatrixWidth>1</MatrixWidth>
+        <MatrixHeight>1</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>01</ows:Identifier>
+        <ScaleDenominator>1633594.8106035714</ScaleDenominator>
+        <TopLeftCorner>-450049.224572 7921085.917351</TopLeftCorner>
+        <TileWidth>3000</TileWidth>
+        <TileHeight>3000</TileHeight>
+        <MatrixWidth>2</MatrixWidth>
+        <MatrixHeight>2</MatrixHeight>
+      </TileMatrix>
+      <TileMatrix>
+        <ows:Identifier>02</ows:Identifier>
+        <ScaleDenominator>816797.4053017857</ScaleDenominator>
+        <TopLeftCorner>-450049.224572 7921085.917351</TopLeftCorner>
+        <TileWidth>3000</TileWidth>
+        <TileHeight>3000</TileHeight>
+        <MatrixWidth>4</MatrixWidth>
+        <MatrixHeight>4</MatrixHeight>
+      </TileMatrix>
+    </TileMatrixSet>
+  </Contents>
+  <ServiceMetadataURL xlink:href="https://flysafe.radar.knmi.cloud/wmts/1.0.0/WMTSCapabilities.xml"/>
+</Capabilities>
